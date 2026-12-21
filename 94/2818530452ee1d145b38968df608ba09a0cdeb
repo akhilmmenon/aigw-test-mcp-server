@@ -1,0 +1,23 @@
+.gitignore
+  s_45cbbea7c7e758::t_8006a0cc1e0d16 1
+package.json
+  s_45cbbea7c7e758::t_25a5a2e107ba70 1-15
+render.yaml
+  s_45cbbea7c7e758::t_78a859ad078226 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "942818530452ee1d145b38968df608ba09a0cdeb",
+  "prompts": {},
+  "sessions": {
+    "s_45cbbea7c7e758": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1f679e42-5422-44da-97ee-5c21d3b5a741",
+        "model": "unknown"
+      },
+      "human_author": "Akhil Menon <akhil.menon@portkey.ai>"
+    }
+  }
+}
