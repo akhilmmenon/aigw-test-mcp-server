@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: aigw-test-mcp-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: PORT
+        value: 3001

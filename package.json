@@ -1,0 +1,15 @@
+{
+  "name": "aigw-test-mcp-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Throwaway public MCP server (streamable HTTP) for gateway budget/MCP repro. Delete after use.",
+  "scripts": {
+    "start": "mcp-server-everything streamableHttp"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server-everything": "2.5.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
